@@ -1,0 +1,16 @@
+{
+  "name": "Suitz - Sastrería & Medidas",
+  "short_name": "Suitz",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2808/2808263.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
