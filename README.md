@@ -1,4 +1,4 @@
-# Sistema de Gestión para Sastrería "L'Élégance"
+# Sistema de Gestión para Sastrería "suitz"
 
 Un sistema web completo para gestionar clientes y prendas de vestir en una sastrería, desarrollado con Node.js, Express, MySQL y Vanilla JS/CSS.
 
