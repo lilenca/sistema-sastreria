@@ -289,3 +289,12 @@ function generatePDF(prendaJsonStr) {
         });
     });
 }
+
+// Registrar Service Worker para PWA (Instalación de App)
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+        .then(() => console.log('Service Worker registrado para instalación de App.'))
+        .catch(err => console.error('Error en Service Worker:', err));
+    });
+}
