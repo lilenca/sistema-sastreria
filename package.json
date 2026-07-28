@@ -11,6 +11,13 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
-    "mysql2": "^3.9.7"
+    "mysql2": "^3.9.7",
+    "@supabase/supabase-js": "^2.35.0",
+    "pg": "^8.11.1"
   }
 }
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "db:init": "node scripts/run_sql.js database/init_supabase.sql"
+  }

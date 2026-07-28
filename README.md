@@ -48,3 +48,10 @@ Un sistema web completo para gestionar clientes y prendas de vestir en una sastr
 - `/database`: Script SQL inicial.
 - `/public`: Archivos del frontend (HTML, CSS, JS).
 - `/src`: Código fuente del servidor (Controladores, Rutas y Configuración).
+
+Documentación relevante:
+
+- [ARCHITECTURE.md](ARCHITECTURE.md) — arquitectura del proyecto.
+- [STRUCTURE.md](STRUCTURE.md) — árbol de archivos y descripción.
+- [SUPABASE_INTEGRATION.md](SUPABASE_INTEGRATION.md) — pasos para crear y conectar Supabase.
+- [DEPLOYMENT.md](DEPLOYMENT.md) — instrucciones para desplegar en Vercel u otros hosts.
